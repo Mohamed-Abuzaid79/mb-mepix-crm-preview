@@ -1,2 +1,1 @@
-# mb-mepix-crm-preview
-MB Engineering / MEPiX CRM - staging preview on the live database
+mb-mepix-crm - MB Engineering (MEPiX) demo CRM
